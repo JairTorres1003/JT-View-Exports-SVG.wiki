@@ -28,3 +28,9 @@ The "View Exports SVG" extension is tailored for developers working with JavaScr
 
 - **Visual Studio Code Integration:**
   - Seamlessly integrated into the Visual Studio Code environment, ensuring a familiar and convenient user experience.
+
+## Features
+
+Explore the detailed features of the "View Exports SVG" extension and discover how it can elevate your icon management workflow.
+
+[Continue to Features](Features)
