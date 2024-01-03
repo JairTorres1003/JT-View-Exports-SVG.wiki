@@ -1,82 +1,18 @@
-## Contributions Wiki for View Exports SVG
+# View Exports SVG
 
-### Contributions
+Welcome to the official repository for the "View Exports SVG" extension.
 
-We appreciate your interest in contributing to View Exports SVG! Contributions are essential to improving and growing this extension. Here, you'll find information on how to contribute effectively.
+## Overview
 
-### Reporting Issues
+"View Exports SVG" is a Visual Studio Code extension designed to simplify the management and exploration of SVG icons within your projects.
 
-If you encounter a bug or have an idea for a new feature, please [create an issue](https://github.com/JairTorres1003/JT-View-Exports-SVG/issues) in our repository. Be sure to provide all necessary information, such as details about the problem or the new functionality you're suggesting.
+## Quick Links
 
-### Contributing Code
+- [Documentation](Documentation)
+- [Features](Features)
+- [LICENSE](LICENSE)
 
-If you want to contribute code, follow these steps:
+## Project Status
 
-1. Fork the View Exports SVG repository.
-
-2. Clone your fork to your local machine:
-
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/JT-View-Exports-SVG.git
-   ```
-
-3. Create a branch for your contribution:
-
-   ```bash
-   git checkout -b feature/<my-contribution>
-   ```
-
-4. Make your changes and ensure you follow the project's coding style and best practices.
-
-5. Commit your changes:
-
-   ```bash
-   git commit -m "Add my contribution"
-   ```
-6. Push your changes to your fork:
-
-   ```bash
-   git push origin my-contribution
-   ```
-
-7. Open a [Pull Request](https://github.com/JairTorres1003/JT-View-Exports-SVG/pulls) in our main repository. Describe your changes in detail and provide context for your contribution.
-
-### Local Development (Continued)
-
-If you want to run the extension in your local environment to test your changes, follow these steps:
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/JairTorres1003/JT-View-Exports-SVG.git
-   ```
-
-2. Install dependencies:
-
-   ```bash
-   npm run install:all
-   ```
-
-3. Build the webview UI:
-
-   ```bash
-   npm run build:webview
-   ```
-
-4. Compile the extension:
-
-   ```bash
-   npm run compile
-   ```
-
-5. Press F5 to start a new instance of Visual Studio Code with the extension loaded.
-
-### Contribution Guidelines
-
-Please follow our contribution guidelines and coding style when submitting contributions. Ensure your changes are compatible and follow the project's development workflow.
-
-### License
-
-View Exports SVG is distributed under the [MIT License](LICENSE). By contributing to this project, you agree that your contributions will be governed by this license.
-
-Thank you for your interest in contributing to View Exports SVG. We look forward to your contributions and suggestions!
+- Latest Version: 3.0.0
+- Last Update: January 2, 2024
