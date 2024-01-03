@@ -1,5 +1,3 @@
-# Documentation
-
 Welcome to the documentation for the "View Exports SVG" extension. This extension revolutionizes your Visual Studio Code experience by providing a powerful and efficient solution for managing and exploring SVG icons within your projects.
 
 ## Overview
