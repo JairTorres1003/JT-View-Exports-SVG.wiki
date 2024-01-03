@@ -1,12 +1,12 @@
 The "View Exports SVG" extension is designed to simplify the exploration and management of SVG icons within your React projects in your Visual Studio Code workspace. Follow these steps to make the most of its features:
 
-1. **Select Files:**
+### 1. **Select Files:**
    - Choose one or more files containing SVG icons in your Visual Studio Code workspace. (Refer to [SVG SUPPORT](https://github.com/JairTorres1003/JT-View-Exports-SVG/blob/main/SVG%20SUPPORT.md) for details on supported SVG icon component types))
 
   > [!NOTE]
   > The extension is designed for use in `.js`, `.jsx`, `.ts`, and `.tsx` files.
 
-2. **Access the Extension:**
+### 2. **Access the Extension:**
    - **Option 1: File Explorer**
      - Right-click on the selected files in the file explorer and in the context menu, choose the "View SVG Exports 🔍" option.
 
@@ -30,18 +30,18 @@ The "View Exports SVG" extension is designed to simplify the exploration and man
          <img width="686" alt="Captura de pantalla 2024-01-03 a la(s) 5 29 17 p m" src="https://github.com/JairTorres1003/JT-View-Exports-SVG/assets/83931760/3ab62981-a49c-4085-87e8-ff53d263de6f">
 
 
-4. **Explore the Panel:**
+### 4. **Explore the Panel:**
    - A panel will appear, showcasing all the SVG icons found in the selected files.
 
      <img width="1024" alt="Captura de pantalla 2024-01-03 a la(s) 5 43 23 p m" src="https://github.com/JairTorres1003/JT-View-Exports-SVG/assets/83931760/8566ca4d-a7a8-42a4-9812-4c3a41ab317c">
 
-5. **Search Icons:**
+### 5. **Search Icons:**
    - Utilize the search bar in the panel to filter icons based on their names.
 
-6. **Copy Icon Names:**
+### 6. **Copy Icon Names:**
    - Click on an SVG icon to copy its name to the clipboard.
 
-7. **Customize with Playground:**
+### 7. **Customize with Playground:**
    - If desired, navigate to the Developer Tools panel to access the Playground. The panel opens by clicking the button located in the top-right corner of the panel.
    - Experiment with customizing the icon using various props defined in the component.
 
@@ -58,10 +58,10 @@ The "View Exports SVG" extension is designed to simplify the exploration and man
   >   );
   >   ```
 
-8. **Validated SVG Components:**
+### 8. **Validated SVG Components:**
    - The extension supports various aspects of SVG validation, ensuring correct usage of exported components. This includes validation of exported components, fragments, the `xmlns` attribute, declared properties, and support for Framer Motion.
 
-9. **Supported SVG Tags:**
+### 9. **Supported SVG Tags:**
    - The extension validates SVG components against a list of supported SVG tags. Refer to the [SVG SUPPORT](https://github.com/JairTorres1003/JT-View-Exports-SVG/blob/main/SVG%20SUPPORT.md) documentation for a comprehensive list of supported tags.
 
 Now you are ready to efficiently manage your SVG icons with the "View Exports SVG" extension. Experiment with different features, and make icon exploration a breeze in your projects.
