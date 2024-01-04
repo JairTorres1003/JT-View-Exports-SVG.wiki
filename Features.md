@@ -1,3 +1,15 @@
+Explore the detailed features of the "View Exports SVG" extension and discover how it can elevate your icon management workflow.
+
+### Version 3.0.1 - Jan 4, 2024
+
+**Documentation Updates**
+
+- **Wiki Enhancements:** Added and refined documentation in the project's wiki.
+- **Clarifications:** Provided additional clarifications and examples for better understanding.
+- **Usage Instructions:** Improved user guidance in the documentation.
+
+[Continue to Changelog](https://github.com/JairTorres1003/JT-View-Exports-SVG/blob/main/CHANGELOG.md#301)
+
 ## Version 3.0.0 - Jan 2, 2024
 
 - **Update Dependencies:**
