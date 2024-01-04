@@ -4,7 +4,9 @@ Welcome to the official repository for the "View Exports SVG" extension.
 
 ## Overview
 
-"View Exports SVG" is a Visual Studio Code extension designed to simplify the management and exploration of SVG icons within your projects.
+**Discover the convenience of exploring and searching for SVG icons exported from JavaScript, JSX, TypeScript, or TSX files with the powerful 'View Exports SVG' extension for Visual Studio Code.**
+
+Enhance your creative workflow by visualizing all your icon assets in one central location. Optimize your development process and bring your icons to life with this essential tool for developers!
 
 ## Quick Links
 
