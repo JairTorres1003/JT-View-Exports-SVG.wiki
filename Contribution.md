@@ -38,36 +38,6 @@ If you want to contribute code, follow these steps:
 
 7. Open a [Pull Request](https://github.com/JairTorres1003/JT-View-Exports-SVG/pulls) in our main repository. Describe your changes in detail and provide context for your contribution.
 
-## Local Development (Continued)
-
-If you want to run the extension in your local environment to test your changes, follow these steps:
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/JairTorres1003/JT-View-Exports-SVG.git
-   ```
-
-2. Install dependencies:
-
-   ```bash
-   npm run install:all
-   ```
-
-3. Build the webview UI:
-
-   ```bash
-   npm run build:webview
-   ```
-
-4. Compile the extension:
-
-   ```bash
-   npm run compile
-   ```
-
-5. Press F5 to start a new instance of Visual Studio Code with the extension loaded.
-
 ## Contribution Guidelines
 
 Please follow our contribution guidelines and coding style when submitting contributions. Ensure your changes are compatible and follow the project's development workflow.
