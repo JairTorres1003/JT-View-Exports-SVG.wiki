@@ -68,7 +68,7 @@ If you want to run the extension in your local environment to test your changes,
 
 5. Press F5 to start a new instance of Visual Studio Code with the extension loaded.
 
-## Guidelines
+## Contribution Guidelines
 
 Please follow our contribution guidelines and coding style when submitting contributions. Ensure your changes are compatible and follow the project's development workflow.
 
