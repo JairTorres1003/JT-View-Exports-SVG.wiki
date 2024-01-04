@@ -40,3 +40,4 @@ If you're interested in contributing to the development of the "View Exports SVG
 
 Thank you for considering contributing to the "View Exports SVG" extension! Your help is much appreciated.
 
+[Continue to Contribution](Contribution)
