@@ -14,7 +14,7 @@ Enhance your creative workflow by visualizing all your icon assets in one centra
 - [Features](Features)
 - [Installation](Installation)
 - [Usage](Usage)
-- [Contribution Guidelines](Contribution%20Guidelines)
+- [Contribution](Contribution)
 - [LICENSE](LICENSE)
 
 
