@@ -23,5 +23,5 @@ Enhance your creative workflow by visualizing all your icon assets in one centra
 
 ## Project Status
 
-- Latest Version: 3.0.0
-- Last Update: January 2, 2024
+- Latest Version: 3.0.1
+- Last Update: January 4, 2024
