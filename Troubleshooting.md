@@ -23,7 +23,7 @@ If you encounter any issues while using the "View Exports SVG" extension, check 
 **Issue:** Error messages appear during the analysis of code files.
 
 **Solution:**
-- Revise los mensajes de error en la consola del desarrollador accesible a través de la paleta de comandos (`Ctrl+Shift+P` or `Cmd+Shift+P`) -> `Developer Tools`.
+- Review error messages in the developer console accessible through the command palette (`Ctrl+Shift+P` or `Cmd+Shift+P`) -> `Developer Tools`.
 - Check for syntax errors or incorrect usage of SVG components in your code.
 
 ### 4. **Icons Not Displaying in Panel**
