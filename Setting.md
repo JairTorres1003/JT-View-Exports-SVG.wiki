@@ -1,5 +1,7 @@
 This setting allows the extension to suggest icon files available in the workspace and user space when accessed through the command palette.
 
+<img width="1440" alt="Captura de pantalla 2024-06-23 a la(s) 10 20 03 a m" src="https://github.com/JairTorres1003/JT-View-Exports-SVG/assets/83931760/bc461e6f-3d8e-4990-bc38-e387737d2550">
+
 ## Workspace Configuration
 
 In the workspace settings, the configuration uses relative paths. Here is an example of how to configure the JT-View-Exports-SVG.assetsPath in the workspace settings:
