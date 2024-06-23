@@ -1,6 +1,23 @@
 Explore the detailed features of the "View Exports SVG" extension and discover how it can elevate your icon management workflow.
 
-### Version 3.0.1 - Jan 4, 2024
+## Version 3.1.1 - Jun 23, 2024
+
+**Bug Fixes**
+
+- Minor bug fixes and improvements.
+
+[Continue to Changelog](https://github.com/JairTorres1003/JT-View-Exports-SVG/blob/main/CHANGELOG.md#311)
+
+## Version 3.1.0 - Feb 11, 2024
+
+**Adds Configurations**
+
+- **New Configuration:** Introduces the `JT-View-Exports-SVG.assetsPath` configuration to define in the workspace and/or user settings the files that have been opened and have icons available in the workspace.
+- **Internationalization Update:** Adds new translations.
+
+[Continue to Changelog](https://github.com/JairTorres1003/JT-View-Exports-SVG/blob/main/CHANGELOG.md#310)
+
+## Version 3.0.1 - Jan 4, 2024
 
 **Documentation Updates**
 
