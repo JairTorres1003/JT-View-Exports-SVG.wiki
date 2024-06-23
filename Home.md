@@ -15,6 +15,7 @@ Enhance your creative workflow by visualizing all your icon assets in one centra
 - [Demo](Demo)
 - [Installation](Installation)
 - [Usage](Usage)
+- [Setting](Setting)
 - [Development](Development)
 - [Contribution](Contribution)
 - [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions-(FAQ))
@@ -23,5 +24,5 @@ Enhance your creative workflow by visualizing all your icon assets in one centra
 
 ## Project Status
 
-- Latest Version: 3.0.1
-- Last Update: January 4, 2024
+- Latest Version: 3.1.1
+- Last Update: June 23, 2024
