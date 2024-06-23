@@ -1,6 +1,6 @@
 ## General Questions
 
-### Q: Wh at is "View Exports SVG" and how does it work?
+### Q: What is "View Exports SVG" and how does it work?
 
 > **A:** "View Exports SVG" is a Visual Studio Code extension designed to help developers explore and search for SVG icons exported from JavaScript, JSX, TypeScript, or TSX files. It provides a convenient way to manage and visualize icon assets within your projects.
 
@@ -16,7 +16,7 @@
 
 ### Q: I don't see any SVG icons in the panel. What should I do?
 
-> [!NOTE]**A:** Make sure that your code files contain valid SVG exports. Refer to the [SVG SUPPORT](https://github.com/JairTorres1003/JT-View-Exports-SVG/blob/main/SVG%20SUPPORT.md) documentation for guidelines on valid SVG exports.
+> **A:** Make sure that your code files contain valid SVG exports. Refer to the [SVG SUPPORT](https://github.com/JairTorres1003/JT-View-Exports-SVG/blob/main/SVG%20SUPPORT.md) documentation for guidelines on valid SVG exports.
 
 ### Q: The extension is not working as expected. How can I troubleshoot?
 
